@@ -39,13 +39,13 @@ function Chip({ label, removable = false, onRemove, colorScheme = 'default'}: Ch
             {label}
             {removable && onRemove && (
                 <button
-                    className="-mr-2.5 group-hover:bg-gray-100 rounded-full p-1 hover:!bg-gray-300 bg-transparent active:bg-transparent focus:ring-2 focus:ring-blue-600 focus:outline-none focus:bg-gray-300 transition-colors"
+                    className="-mr-2.5 group-hover:bg-gray-100 rounded-full p-1 hover:bg-gray-300 bg-transparent active:bg-transparent focus:ring-2 focus:ring-blue-600 focus:outline-0 focus:bg-gray-300 transition-colors active:ring-transparent"
                     onClick={(e) => {
                         onRemove();
                         e.currentTarget.blur();
                     }}
                 >
-                    <img src={close} alt="close" className="w-3" />
+                    <img src={close} alt="X" className="w-3" />
                 </button>
             )}
         </div>
